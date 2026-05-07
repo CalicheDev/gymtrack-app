@@ -1,0 +1,12 @@
+{
+  "appId": "com.gymtrack.app",
+  "appName": "GymTrack",
+  "webDir": "dist",
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 1500,
+      "backgroundColor": "#080810",
+      "showSpinner": false
+    }
+  }
+}
